@@ -14,9 +14,8 @@ Open [`script.js`](script.js) and edit the `STUDIO_CONFIG` object at the top:
 - `email` — `coffinnails84@yahoo.com`
 - `hoursLine1`–`hoursLine3` — Tuesday–Saturday, 10:00 AM–6:00 PM (Closed Sun & Mon)
 
-### 2. Add her real photos
-Place her photos inside the [`assets/`](assets/) folder following [`assets/README.md`](assets/README.md).
-No generated stock images are included — every slot is ready for real work, and you can **click or drag-and-drop any image onto a slot** in the browser to preview how it looks immediately.
+### 2. Updating photos
+All photos live inside the [`assets/`](assets/) folder (see [`assets/README.md`](assets/README.md)). Visitor photo uploading and drag-and-drop replacement are disabled for production security.
 
 ### 3. Edit services
 Open [`index.html`](index.html) and look for `#service-menu` to tweak service titles or descriptions.

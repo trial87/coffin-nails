@@ -6,6 +6,8 @@
   <title>Coffin Nails — Gel-Only Nail Studio | Kingsport, TN</title>
   <meta name="description" content="Gel-only nail studio by Kristin Tackett in Kingsport, TN. Classic gel, builder gel, soft gel extensions, and custom nail art.">
   <meta name="theme-color" content="#110e0d">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
 
   <!-- Social / Link Preview Cover -->
   <meta property="og:type" content="website">
@@ -30,11 +32,24 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600;1,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="styles.css?v=2">
+  <link rel="stylesheet" href="styles.css?v=3">
 </head>
 <body>
   <!-- Subtle ambient grain texture -->
   <div class="grain-overlay" aria-hidden="true"></div>
+
+  <!-- In-App Browser Security Notice (shown automatically only inside Instagram/Facebook WebViews) -->
+  <div class="browser-banner" id="browser-banner" role="region" aria-label="Open in secure browser" hidden>
+    <div class="container browser-banner-inner">
+      <p class="browser-banner-text" id="browser-banner-text">
+        For the best &amp; most secure experience, open Coffin Nails in your main browser (Safari or Chrome).
+      </p>
+      <div class="browser-banner-actions">
+        <a href="https://trial87.github.io/coffin-nails/" class="browser-banner-btn" id="browser-banner-action" rel="noopener noreferrer">Open in Browser</a>
+        <button type="button" class="browser-banner-close" id="browser-banner-close" aria-label="Dismiss browser notice">&times;</button>
+      </div>
+    </div>
+  </div>
 
   <!-- Header -->
   <header class="site-header" id="site-header">
@@ -53,7 +68,7 @@
       </nav>
 
       <div class="header-actions">
-        <a href="https://www.facebook.com/share/1FpADkuexw/" class="btn btn-outline btn-sm" id="header-book-btn" data-config-href="bookingUrl" target="_blank" rel="noopener noreferrer">Book Now</a>
+        <a href="https://www.facebook.com/share/1FpADkuexw/" class="btn btn-outline btn-sm" id="header-book-btn" data-config-href="bookingUrl" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer">Book Now</a>
         <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-menu">
           <span></span>
           <span></span>
@@ -72,8 +87,8 @@
       <a href="#book" class="mobile-nav-link">Contact</a>
     </nav>
     <div class="mobile-menu-ctas">
-      <a href="https://www.facebook.com/share/1FpADkuexw/" class="btn btn-primary btn-block" data-config-href="bookingUrl" target="_blank" rel="noopener noreferrer">Book Appointment</a>
-      <a href="https://www.instagram.com/coffin.nails84?fqnt=b2ozYmg0MHB4MXgw" class="btn btn-sage btn-block btn-sm" data-config-href="instagramUrl" target="_blank" rel="noopener noreferrer">Instagram</a>
+      <a href="https://www.facebook.com/share/1FpADkuexw/" class="btn btn-primary btn-block" data-config-href="bookingUrl" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer">Book Appointment</a>
+      <a href="https://www.instagram.com/coffin.nails84?fqnt=b2ozYmg0MHB4MXgw" class="btn btn-sage btn-block btn-sm" data-config-href="instagramUrl" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer">Instagram</a>
     </div>
   </div>
 
@@ -94,7 +109,7 @@
           </p>
 
           <div class="hero-ctas reveal reveal-delay-3">
-            <a href="https://www.facebook.com/share/1FpADkuexw/" class="btn btn-primary" id="hero-book-btn" data-config-href="bookingUrl" target="_blank" rel="noopener noreferrer">
+            <a href="https://www.facebook.com/share/1FpADkuexw/" class="btn btn-primary" id="hero-book-btn" data-config-href="bookingUrl" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer">
               <span>Book Appointment</span>
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
                 <path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
@@ -104,7 +119,7 @@
           </div>
 
           <div class="hero-quick-links reveal reveal-delay-4">
-            <a href="https://www.instagram.com/coffin.nails84?fqnt=b2ozYmg0MHB4MXgw" class="inline-contact-link" id="hero-instagram-link" data-config-href="instagramUrl" target="_blank" rel="noopener noreferrer">
+            <a href="https://www.instagram.com/coffin.nails84?fqnt=b2ozYmg0MHB4MXgw" class="inline-contact-link" id="hero-instagram-link" data-config-href="instagramUrl" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer">
               Instagram
             </a>
           </div>
@@ -127,18 +142,8 @@
 
         <div class="hero-media reveal reveal-delay-2">
           <div class="hero-media-frame">
-            <div class="photo-slot photo-slot-landscape has-image" data-slot="hero" data-label="Hero — Pearl Cat-Eye &amp; Sculpted Tips" data-hint="assets/hero.jpg · 4:3 landscape" role="button" tabindex="0" aria-label="Hero photo: Pearl cat-eye gel nails with sculpted metallic tips">
-              <img src="assets/hero.jpg" alt="Pearl cat-eye gel manicure with sculpted metallic chrome tips by Kristin Tackett" class="slot-img">
-              <div class="slot-empty">
-                <span class="slot-corner tl" aria-hidden="true"></span>
-                <span class="slot-corner tr" aria-hidden="true"></span>
-                <span class="slot-corner bl" aria-hidden="true"></span>
-                <span class="slot-corner br" aria-hidden="true"></span>
-                <span class="slot-index">00 / Hero</span>
-                <p class="slot-title">Your Signature Gel Set</p>
-                <p class="slot-meta">Save as <code>assets/hero.jpg</code></p>
-                <span class="slot-upload-hint">Click or drop photo to preview</span>
-              </div>
+            <div class="photo-slot photo-slot-landscape has-image">
+              <img src="assets/hero.jpg" alt="Pearl cat-eye gel manicure with sculpted metallic chrome tips by Kristin Tackett" class="slot-img" draggable="false">
             </div>
           </div>
           <p class="media-caption">
@@ -188,26 +193,13 @@
       <div class="container split-grid">
         <div class="split-media reveal">
           <div class="artist-photo-stack">
-            <div class="photo-slot photo-slot-landscape has-image" data-slot="studio" data-label="Artist Portrait — Kristin Tackett" data-hint="assets/studio.jpg · 4:3 landscape" role="button" tabindex="0" aria-label="Portrait of Kristin Tackett holding a nail art brush">
-              <img src="assets/studio.jpg" alt="Kristin Tackett, gel nail specialist, holding a detail brush" class="slot-img slot-img-top">
-              <div class="slot-empty">
-                <span class="slot-corner tl" aria-hidden="true"></span>
-                <span class="slot-corner tr" aria-hidden="true"></span>
-                <span class="slot-corner bl" aria-hidden="true"></span>
-                <span class="slot-corner br" aria-hidden="true"></span>
-                <span class="slot-index">Artist</span>
-                <p class="slot-title">Kristin Tackett</p>
-                <p class="slot-meta">Save as <code>assets/studio.jpg</code></p>
-                <span class="slot-upload-hint">Click or drop photo to preview</span>
-              </div>
+            <div class="photo-slot photo-slot-landscape has-image">
+              <img src="assets/studio.jpg" alt="Kristin Tackett, gel nail specialist, holding a detail brush" class="slot-img slot-img-top" draggable="false">
             </div>
 
             <div class="mascot-card">
-              <div class="photo-slot photo-slot-mascot has-image" data-slot="mascot" data-label="Studio Mascot" data-hint="assets/mascot.jpg" role="button" tabindex="0" aria-label="Studio mascot cat holding a nail file">
-                <img src="assets/mascot.jpg" alt="Sphynx cat studio mascot holding a nail file" class="slot-img">
-                <div class="slot-empty">
-                  <span class="slot-index">Mascot</span>
-                </div>
+              <div class="photo-slot photo-slot-mascot has-image">
+                <img src="assets/mascot.jpg" alt="Sphynx cat studio mascot holding a nail file" class="slot-img" draggable="false">
               </div>
               <div class="mascot-caption">
                 <span class="mascot-label">Studio Supervisor</span>
@@ -288,7 +280,7 @@
                 <span class="pricing-kicker">Natural &amp; Structured</span>
                 <h3 class="pricing-card-title">Manicures</h3>
               </div>
-              <a href="https://www.facebook.com/share/1FpADkuexw/" class="menu-book-link" data-config-href="bookingUrl" target="_blank" rel="noopener noreferrer">Book</a>
+              <a href="https://www.facebook.com/share/1FpADkuexw/" class="menu-book-link" data-config-href="bookingUrl" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer">Book</a>
             </div>
             <ul class="price-list">
               <li class="price-row">
@@ -326,7 +318,7 @@
                 <span class="pricing-kicker">Full-Coverage Length</span>
                 <h3 class="pricing-card-title">Soft Gel Extensions</h3>
               </div>
-              <a href="https://www.facebook.com/share/1FpADkuexw/" class="menu-book-link" data-config-href="bookingUrl" target="_blank" rel="noopener noreferrer">Book</a>
+              <a href="https://www.facebook.com/share/1FpADkuexw/" class="menu-book-link" data-config-href="bookingUrl" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer">Book</a>
             </div>
             <div class="length-grid">
               <div class="length-pill">
@@ -416,7 +408,7 @@
           <span class="notes-dot" aria-hidden="true"></span>
           <span>Repairs start at <strong>$5 / nail</strong></span>
           <span class="notes-dot" aria-hidden="true"></span>
-          <span>Starting prices &middot; Send inspo on <a href="https://www.facebook.com/share/1FpADkuexw/" id="inspo-facebook-link" data-config-href="bookingUrl" target="_blank" rel="noopener noreferrer">Facebook</a> or <a href="https://www.instagram.com/coffin.nails84?fqnt=b2ozYmg0MHB4MXgw" id="inspo-instagram-link" data-config-href="instagramUrl" target="_blank" rel="noopener noreferrer">Instagram</a></span>
+          <span>Starting prices &middot; Send inspo on <a href="https://www.facebook.com/share/1FpADkuexw/" id="inspo-facebook-link" data-config-href="bookingUrl" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer">Facebook</a> or <a href="https://www.instagram.com/coffin.nails84?fqnt=b2ozYmg0MHB4MXgw" id="inspo-instagram-link" data-config-href="instagramUrl" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer">Instagram</a></span>
         </div>
 
         <!-- Compact Refer a Friend Perk -->
@@ -427,7 +419,7 @@
             <h3 class="referral-title">Give $10, <em>Get $10.</em></h3>
             <p class="referral-desc">When your friend completes their first visit, you both get $10 off a base service. <span class="referral-fine">(Art &amp; add-ons priced separately.)</span></p>
           </div>
-          <a href="https://www.instagram.com/coffin.nails84?fqnt=b2ozYmg0MHB4MXgw" class="btn btn-sage btn-sm" id="referral-copy-btn" data-config-href="instagramUrl" target="_blank" rel="noopener noreferrer">
+          <a href="https://www.instagram.com/coffin.nails84?fqnt=b2ozYmg0MHB4MXgw" class="btn btn-sage btn-sm" id="referral-copy-btn" data-config-href="instagramUrl" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer">
             <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true">
               <rect x="9" y="9" width="11" height="11" rx="2" stroke="currentColor" stroke-width="1.6"/>
               <path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
@@ -453,12 +445,8 @@
 
         <div class="gallery-grid" id="gallery-grid">
           <figure class="gallery-item" data-category="art" data-caption="Flames, Cherries, Checkerboard &amp; 8-Ball" data-tag="Custom Art">
-            <div class="photo-slot photo-slot-landscape has-image" data-slot="work-01" data-label="Work 01 — Retro Custom Art" data-hint="assets/work-01.jpg" role="button" tabindex="0" aria-label="Retro custom gel nail art with flames, cherries, checkerboard, and 8-ball">
-              <img src="assets/work-01.jpg" alt="Custom gel manicure with red flames, cherries, checkerboard tips, and 8-ball art" class="slot-img">
-              <div class="slot-empty">
-                <span class="slot-index">01</span>
-                <p class="slot-title">Custom Art</p>
-              </div>
+            <div class="photo-slot photo-slot-landscape has-image" role="button" tabindex="0" aria-label="Retro custom gel nail art with flames, cherries, checkerboard, and 8-ball">
+              <img src="assets/work-01.jpg" alt="Custom gel manicure with red flames, cherries, checkerboard tips, and 8-ball art" class="slot-img" draggable="false">
               <div class="gallery-overlay">
                 <span class="gallery-tag">Custom Art</span>
                 <span class="gallery-caption">Flames, Cherries &amp; 8-Ball</span>
@@ -467,12 +455,8 @@
           </figure>
 
           <figure class="gallery-item" data-category="art" data-caption="Black, Magenta Pinstripe &amp; Stitch Art" data-tag="Custom Art">
-            <div class="photo-slot photo-slot-landscape has-image" data-slot="work-02" data-label="Work 02 — Alternative Custom Art" data-hint="assets/work-02.jpg" role="button" tabindex="0" aria-label="Black and magenta custom gel nail art with pinstripes and stitch details">
-              <img src="assets/work-02.jpg" alt="Alternative gel nail art featuring black, magenta pinstripes, skulls, and stitched accents" class="slot-img">
-              <div class="slot-empty">
-                <span class="slot-index">02</span>
-                <p class="slot-title">Custom Art</p>
-              </div>
+            <div class="photo-slot photo-slot-landscape has-image" role="button" tabindex="0" aria-label="Black and magenta custom gel nail art with pinstripes and stitch details">
+              <img src="assets/work-02.jpg" alt="Alternative gel nail art featuring black, magenta pinstripes, skulls, and stitched accents" class="slot-img" draggable="false">
               <div class="gallery-overlay">
                 <span class="gallery-tag">Custom Art</span>
                 <span class="gallery-caption">Pinstripe &amp; Stitch Set</span>
@@ -481,12 +465,8 @@
           </figure>
 
           <figure class="gallery-item" data-category="art" data-caption="Hand-Painted Holiday Swatch Collection" data-tag="Custom Art">
-            <div class="photo-slot photo-slot-landscape has-image" data-slot="work-03" data-label="Work 03 — Holiday Art Swatches" data-hint="assets/work-03.jpg" role="button" tabindex="0" aria-label="Hand-painted holiday gel nail art swatches">
-              <img src="assets/work-03.jpg" alt="Five hand-painted gel nail art swatches: plaid, holly, snowflake, knit texture, and peppermint stripe" class="slot-img slot-img-contain">
-              <div class="slot-empty">
-                <span class="slot-index">03</span>
-                <p class="slot-title">Seasonal Art</p>
-              </div>
+            <div class="photo-slot photo-slot-landscape has-image" role="button" tabindex="0" aria-label="Hand-painted holiday gel nail art swatches">
+              <img src="assets/work-03.jpg" alt="Five hand-painted gel nail art swatches: plaid, holly, snowflake, knit texture, and peppermint stripe" class="slot-img slot-img-contain" draggable="false">
               <div class="gallery-overlay">
                 <span class="gallery-tag">Custom Art</span>
                 <span class="gallery-caption">Hand-Painted Holiday Swatches</span>
@@ -495,12 +475,8 @@
           </figure>
 
           <figure class="gallery-item" data-category="collections" data-caption="Cat-Eye, Shimmer &amp; Seasonal Sets" data-tag="Collections">
-            <div class="photo-slot photo-slot-landscape has-image" data-slot="work-04" data-label="Work 04 — Seasonal &amp; Cat-Eye Collage" data-hint="assets/work-04.jpg" role="button" tabindex="0" aria-label="Collage of cat-eye, shimmer, floral, and autumn gel nail sets">
-              <img src="assets/work-04.jpg" alt="Five-photo collage featuring metallic cat-eye, orange shimmer, floral tips, and autumn pumpkin gel nails" class="slot-img slot-img-contain">
-              <div class="slot-empty">
-                <span class="slot-index">04</span>
-                <p class="slot-title">Collections</p>
-              </div>
+            <div class="photo-slot photo-slot-landscape has-image" role="button" tabindex="0" aria-label="Collage of cat-eye, shimmer, floral, and autumn gel nail sets">
+              <img src="assets/work-04.jpg" alt="Five-photo collage featuring metallic cat-eye, orange shimmer, floral tips, and autumn pumpkin gel nails" class="slot-img slot-img-contain" draggable="false">
               <div class="gallery-overlay">
                 <span class="gallery-tag">Collections</span>
                 <span class="gallery-caption">Cat-Eye &amp; Seasonal Sets</span>
@@ -509,12 +485,8 @@
           </figure>
 
           <figure class="gallery-item" data-category="collections" data-caption="Studio Favorites &amp; Bold Designs" data-tag="Collections">
-            <div class="photo-slot photo-slot-landscape has-image" data-slot="work-05" data-label="Work 05 — Studio Favorites Collage" data-hint="assets/work-05.jpg" role="button" tabindex="0" aria-label="Collage of studio favorite gel nail sets including tortoiseshell, pastels, and 3D florals">
-              <img src="assets/work-05.jpg" alt="Nine-photo collage of custom gel manicures including tortoiseshell, neon brights, pastel swirls, and 3D flowers" class="slot-img slot-img-contain">
-              <div class="slot-empty">
-                <span class="slot-index">05</span>
-                <p class="slot-title">Collections</p>
-              </div>
+            <div class="photo-slot photo-slot-landscape has-image" role="button" tabindex="0" aria-label="Collage of studio favorite gel nail sets including tortoiseshell, pastels, and 3D florals">
+              <img src="assets/work-05.jpg" alt="Nine-photo collage of custom gel manicures including tortoiseshell, neon brights, pastel swirls, and 3D flowers" class="slot-img slot-img-contain" draggable="false">
               <div class="gallery-overlay">
                 <span class="gallery-tag">Collections</span>
                 <span class="gallery-caption">Studio Favorites Collage</span>
@@ -523,12 +495,8 @@
           </figure>
 
           <figure class="gallery-item" data-category="art" data-caption="Coffin Nails by Kristin — Chrome, Burgundy &amp; Pinstripe" data-tag="Custom Art">
-            <div class="photo-slot photo-slot-landscape has-image" data-slot="work-06" data-label="Work 06 — Signature Card &amp; Set" data-hint="assets/work-06.jpg" role="button" tabindex="0" aria-label="Hand holding the Coffin Nails by Kristin business card with silver chrome, burgundy, and black pinstripe gel nails">
-              <img src="assets/work-06.jpg" alt="Client hand holding Coffin Nails by Kristin business card showing custom black, burgundy pinstripe, and silver chrome gel nail art" class="slot-img slot-img-card">
-              <div class="slot-empty">
-                <span class="slot-index">06</span>
-                <p class="slot-title">Custom Art</p>
-              </div>
+            <div class="photo-slot photo-slot-landscape has-image" role="button" tabindex="0" aria-label="Hand holding the Coffin Nails by Kristin business card with silver chrome, burgundy, and black pinstripe gel nails">
+              <img src="assets/work-06.jpg" alt="Client hand holding Coffin Nails by Kristin business card showing custom black, burgundy pinstripe, and silver chrome gel nail art" class="slot-img slot-img-card" draggable="false">
               <div class="gallery-overlay">
                 <span class="gallery-tag">Custom Art</span>
                 <span class="gallery-caption">Coffin Nails Signature Set</span>
@@ -537,12 +505,8 @@
           </figure>
 
           <figure class="gallery-item" data-category="art" data-caption="Coastal Summer — Starfish, Fish &amp; Stripes" data-tag="Custom Art">
-            <div class="photo-slot photo-slot-landscape has-image" data-slot="work-07" data-label="Work 07 — Coastal Summer Set" data-hint="assets/work-07.jpg" role="button" tabindex="0" aria-label="Coastal summer gel nail art with starfish, pink fish, floral tips, and bright stripes">
-              <img src="assets/work-07.jpg" alt="Bright summer gel manicure with hand-painted starfish, pink fish, floral tips, and orange stripes" class="slot-img">
-              <div class="slot-empty">
-                <span class="slot-index">07</span>
-                <p class="slot-title">Custom Art</p>
-              </div>
+            <div class="photo-slot photo-slot-landscape has-image" role="button" tabindex="0" aria-label="Coastal summer gel nail art with starfish, pink fish, floral tips, and bright stripes">
+              <img src="assets/work-07.jpg" alt="Bright summer gel manicure with hand-painted starfish, pink fish, floral tips, and orange stripes" class="slot-img" draggable="false">
               <div class="gallery-overlay">
                 <span class="gallery-tag">Custom Art</span>
                 <span class="gallery-caption">Coastal Summer Set</span>
@@ -551,12 +515,8 @@
           </figure>
 
           <figure class="gallery-item" data-category="art" data-caption="Sculpted 3D Flowers, Polka Dots &amp; Zebra" data-tag="Custom Art">
-            <div class="photo-slot photo-slot-landscape has-image" data-slot="work-08" data-label="Work 08 — 3D Floral &amp; Pattern Set" data-hint="assets/work-08.jpg" role="button" tabindex="0" aria-label="Square gel nails with sculpted 3D white flowers, black polka dots, and zebra stripes">
-              <img src="assets/work-08.jpg" alt="Custom square gel nails featuring 3D sculpted white flowers, polka dots, and zebra stripes" class="slot-img">
-              <div class="slot-empty">
-                <span class="slot-index">08</span>
-                <p class="slot-title">Custom Art</p>
-              </div>
+            <div class="photo-slot photo-slot-landscape has-image" role="button" tabindex="0" aria-label="Square gel nails with sculpted 3D white flowers, black polka dots, and zebra stripes">
+              <img src="assets/work-08.jpg" alt="Custom square gel nails featuring 3D sculpted white flowers, polka dots, and zebra stripes" class="slot-img" draggable="false">
               <div class="gallery-overlay">
                 <span class="gallery-tag">Custom Art</span>
                 <span class="gallery-caption">3D Florals &amp; Bold Patterns</span>
@@ -565,12 +525,8 @@
           </figure>
 
           <figure class="gallery-item" data-category="art" data-caption="Hand-Painted Botanical &amp; Sunflower Swatches" data-tag="Custom Art">
-            <div class="photo-slot photo-slot-landscape has-image" data-slot="work-09" data-label="Work 09 — Botanical Floral Swatches" data-hint="assets/work-09.jpg" role="button" tabindex="0" aria-label="Five hand-painted botanical floral gel nail art swatches including tulips and a sunflower">
-              <img src="assets/work-09.jpg" alt="Hand-painted botanical gel nail swatches featuring purple tulips, wildflowers, daisies, and a sunflower" class="slot-img slot-img-floral">
-              <div class="slot-empty">
-                <span class="slot-index">09</span>
-                <p class="slot-title">Custom Art</p>
-              </div>
+            <div class="photo-slot photo-slot-landscape has-image" role="button" tabindex="0" aria-label="Five hand-painted botanical floral gel nail art swatches including tulips and a sunflower">
+              <img src="assets/work-09.jpg" alt="Hand-painted botanical gel nail swatches featuring purple tulips, wildflowers, daisies, and a sunflower" class="slot-img slot-img-floral" draggable="false">
               <div class="gallery-overlay">
                 <span class="gallery-tag">Custom Art</span>
                 <span class="gallery-caption">Hand-Painted Botanical Swatches</span>
@@ -580,7 +536,7 @@
         </div>
 
         <div class="gallery-footer reveal">
-          <a href="https://www.instagram.com/coffin.nails84?fqnt=b2ozYmg0MHB4MXgw" class="btn btn-outline" id="gallery-ig-btn" data-config-href="instagramUrl" target="_blank" rel="noopener noreferrer">
+          <a href="https://www.instagram.com/coffin.nails84?fqnt=b2ozYmg0MHB4MXgw" class="btn btn-outline" id="gallery-ig-btn" data-config-href="instagramUrl" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer">
             See Latest Work on <span data-config="instagramHandle">@coffin.nails84</span>
           </a>
         </div>
@@ -666,14 +622,14 @@
             </p>
 
             <div class="booking-buttons">
-              <a href="https://www.facebook.com/share/1FpADkuexw/" class="btn btn-primary btn-lg" id="book-online-btn" data-config-href="bookingUrl" target="_blank" rel="noopener noreferrer">
+              <a href="https://www.facebook.com/share/1FpADkuexw/" class="btn btn-primary btn-lg" id="book-online-btn" data-config-href="bookingUrl" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer">
                 <span>Book Online</span>
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
                   <path d="M7 17L17 7M17 7H8M17 7v9" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
                 </svg>
               </a>
 
-              <a href="https://www.instagram.com/coffin.nails84?fqnt=b2ozYmg0MHB4MXgw" class="btn btn-sage btn-lg" id="book-instagram-btn" data-config-href="instagramUrl" target="_blank" rel="noopener noreferrer">
+              <a href="https://www.instagram.com/coffin.nails84?fqnt=b2ozYmg0MHB4MXgw" class="btn btn-sage btn-lg" id="book-instagram-btn" data-config-href="instagramUrl" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer">
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
                   <rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.5"/>
                   <circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.5"/>
@@ -721,22 +677,22 @@
 
         <div class="family-grid reveal reveal-delay-2">
           <div class="family-tile">
-            <img src="assets/family-01.jpg" alt="Big brother proudly holding his newborn baby sister in a rocking chair">
+            <img src="assets/family-01.jpg" alt="Big brother proudly holding his newborn baby sister in a rocking chair" draggable="false">
           </div>
           <div class="family-tile">
-            <img src="assets/family-02.jpg" alt="Kristin's kids playing outdoors together in the Tennessee hills">
+            <img src="assets/family-02.jpg" alt="Kristin's kids playing outdoors together in the Tennessee hills" draggable="false">
           </div>
           <div class="family-tile">
-            <img src="assets/family-03.jpg" alt="Smiling portrait of Kristin's daughter" class="slot-img-daughter">
+            <img src="assets/family-03.jpg" alt="Smiling portrait of Kristin's daughter" class="slot-img-daughter" draggable="false">
           </div>
           <div class="family-tile">
-            <img src="assets/family-04.jpg" alt="Family time at home relaxing with the Sphynx cat" class="slot-img-dadcat">
+            <img src="assets/family-04.jpg" alt="Family time at home relaxing with the Sphynx cat" class="slot-img-dadcat" draggable="false">
           </div>
         </div>
 
         <div class="cats-qc-card reveal reveal-delay-3">
           <div class="cats-qc-media">
-            <img src="assets/cats-qc.jpg" alt="Two Sphynx cats peeking out from a cozy blanket with serious expressions" class="slot-img-cats-qc">
+            <img src="assets/cats-qc.jpg" alt="Two Sphynx cats peeking out from a cozy blanket with serious expressions" class="slot-img-cats-qc" draggable="false">
           </div>
           <div class="cats-qc-content">
             <span class="mascot-label">Head of Quality Control</span>
@@ -770,7 +726,7 @@
     </div>
   </footer>
 
-  <!-- Lightbox Modal for Real / Previewed Gallery Photos -->
+  <!-- Read-Only Lightbox Modal for Gallery Photos -->
   <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Gallery photo preview">
     <button class="lightbox-close" id="lightbox-close" type="button" aria-label="Close gallery preview">&times;</button>
     <button class="lightbox-nav lightbox-prev" id="lightbox-prev" type="button" aria-label="Previous photo">
@@ -779,7 +735,7 @@
       </svg>
     </button>
     <figure class="lightbox-figure">
-      <img src="" alt="" id="lightbox-img">
+      <img src="" alt="" id="lightbox-img" draggable="false">
       <figcaption class="lightbox-caption">
         <span id="lightbox-tag" class="gallery-tag"></span>
         <span id="lightbox-text"></span>
@@ -792,12 +748,9 @@
     </button>
   </div>
 
-  <!-- Hidden file input used for live client-side photo preview on empty slots -->
-  <input type="file" id="slot-file-input" accept="image/*" hidden>
-
-  <!-- Subtle toast notification -->
+<!-- Subtle toast notification -->
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-  <script src="script.js?v=2"></script>
+  <script src="script.js?v=3"></script>
 </body>
 </html>

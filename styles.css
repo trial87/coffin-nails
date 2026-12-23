@@ -77,6 +77,10 @@ body.no-scroll {
 img {
   display: block;
   max-width: 100%;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-user-drag: none;
+  -webkit-touch-callout: none;
 }
 
 a {
@@ -293,6 +297,85 @@ code {
   color: var(--sage-bright);
 }
 
+/* In-App Browser Security Banner (only visible in Instagram/Facebook WebViews) */
+.browser-banner {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 80;
+  background: linear-gradient(90deg, #1b281d 0%, #243326 50%, #1b281d 100%);
+  border-bottom: 1px solid var(--sage-line-strong);
+  box-shadow: 0 8px 26px rgba(0, 0, 0, 0.45);
+}
+
+.browser-banner[hidden] {
+  display: none;
+}
+
+.browser-banner-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.9rem;
+  padding-block: 0.65rem;
+}
+
+.browser-banner-text {
+  font-size: 0.82rem;
+  font-weight: 500;
+  color: var(--ink);
+  line-height: 1.4;
+}
+
+.browser-banner-actions {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  flex-shrink: 0;
+}
+
+.browser-banner-btn {
+  padding: 0.42rem 0.9rem;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  background-color: var(--gold);
+  color: #16110e;
+  border-radius: var(--radius-sm);
+  white-space: nowrap;
+  transition: background-color var(--transition);
+}
+
+.browser-banner-btn:hover {
+  background-color: var(--gold-soft);
+}
+
+.browser-banner-close {
+  width: 28px;
+  height: 28px;
+  display: grid;
+  place-items: center;
+  font-size: 1.25rem;
+  line-height: 1;
+  color: var(--ink-muted);
+  border-radius: var(--radius-sm);
+  transition: color var(--transition);
+}
+
+.browser-banner-close:hover {
+  color: var(--ink);
+}
+
+body.has-browser-banner .site-header {
+  top: var(--banner-h, 52px);
+}
+
+body.has-browser-banner .hero {
+  padding-top: calc(var(--header-h) + var(--banner-h, 52px) + 2rem);
+}
+
 /* Header */
 .site-header {
   position: fixed;
@@ -301,7 +384,7 @@ code {
   right: 0;
   height: var(--header-h);
   z-index: 60;
-  transition: background-color var(--transition), border-color var(--transition), backdrop-filter var(--transition);
+  transition: top var(--transition), background-color var(--transition), border-color var(--transition), backdrop-filter var(--transition);
   border-bottom: 1px solid transparent;
 }
 
@@ -740,8 +823,12 @@ code {
   background: linear-gradient(155deg, #1f1916 0%, #161210 55%, #1d1714 100%);
   border: 1px solid var(--gold-line);
   border-radius: var(--radius-sm);
-  cursor: pointer;
+  cursor: default;
   transition: border-color var(--transition), background-color var(--transition);
+}
+
+.gallery-item .photo-slot {
+  cursor: pointer;
 }
 
 .photo-slot-portrait {
@@ -764,18 +851,13 @@ code {
   border-color: var(--gold-line-strong);
 }
 
-.photo-slot.is-dragover {
-  border-color: var(--gold);
-  background: linear-gradient(155deg, #2b221b 0%, #1e1814 100%);
-}
-
 .slot-img {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  opacity: 0;
-  transform: scale(1.015);
-  transition: opacity 0.45s var(--ease-out), transform 0.7s var(--ease-out);
+  opacity: 1;
+  transform: scale(1);
+  transition: transform 0.7s var(--ease-out);
 }
 
 .slot-img-top {
@@ -807,86 +889,8 @@ code {
   object-position: center 44%;
 }
 
-.photo-slot.has-image .slot-img {
-  opacity: 1;
-  transform: scale(1);
-}
-
-.photo-slot.has-image:hover .slot-img {
+.gallery-item .photo-slot:hover .slot-img {
   transform: scale(1.035);
-}
-
-.slot-empty {
-  position: absolute;
-  inset: 0;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  text-align: center;
-  padding: 2rem;
-  gap: 0.65rem;
-  transition: opacity 0.35s var(--ease-out);
-}
-
-.photo-slot.has-image .slot-empty {
-  opacity: 0;
-  pointer-events: none;
-}
-
-.slot-corner {
-  position: absolute;
-  width: 14px;
-  height: 14px;
-  border-color: rgba(210, 178, 127, 0.38);
-  border-style: solid;
-  border-width: 0;
-  pointer-events: none;
-}
-
-.slot-corner.tl { top: 14px; left: 14px; border-top-width: 1px; border-left-width: 1px; }
-.slot-corner.tr { top: 14px; right: 14px; border-top-width: 1px; border-right-width: 1px; }
-.slot-corner.bl { bottom: 14px; left: 14px; border-bottom-width: 1px; border-left-width: 1px; }
-.slot-corner.br { bottom: 14px; right: 14px; border-bottom-width: 1px; border-right-width: 1px; }
-
-.slot-index {
-  font-size: 0.68rem;
-  letter-spacing: 0.22em;
-  text-transform: uppercase;
-  color: var(--gold);
-}
-
-.slot-title {
-  font-family: var(--font-display);
-  font-size: clamp(1.35rem, 2vw, 1.75rem);
-  font-weight: 400;
-  font-style: italic;
-  color: var(--ink);
-  line-height: 1.2;
-}
-
-.slot-meta {
-  font-size: 0.78rem;
-  color: var(--ink-subtle);
-  line-height: 1.55;
-}
-
-.slot-upload-hint {
-  margin-top: 0.6rem;
-  font-size: 0.68rem;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
-  color: var(--ink-muted);
-  padding: 0.45rem 0.9rem;
-  border: 1px solid var(--gold-line);
-  border-radius: var(--radius-sm);
-  transition: border-color var(--transition), color var(--transition), background-color var(--transition);
-}
-
-.photo-slot:hover .slot-upload-hint {
-  border-color: var(--gold);
-  color: var(--gold-soft);
-  background-color: rgba(210, 178, 127, 0.06);
 }
 
 /* Philosophy / Split Section */
