@@ -28,6 +28,7 @@ document.addEventListener('DOMContentLoaded', () => {
   initScrollSpy();
   initServiceFilters();
   initSpotlightCards();
+  initReferralCopyLink();
   initPoliciesAccordion();
   initPhotoSlotsAndLightbox();
   initScrollReveals();
@@ -229,6 +230,51 @@ function initSpotlightCards() {
       card.style.setProperty('--mx', `${event.clientX - rect.left}px`);
       card.style.setProperty('--my', `${event.clientY - rect.top}px`);
     });
+  });
+}
+
+/* --------------------------------------------------------------------------
+   3c. Refer a Friend — Copy Instagram Link & Open Instagram
+   -------------------------------------------------------------------------- */
+function initReferralCopyLink() {
+  const btn = document.getElementById('referral-copy-btn');
+  if (!btn) return;
+
+  const label = btn.querySelector('.referral-btn-label');
+  let resetTimer = null;
+
+  const copyFallback = (value) => {
+    const textarea = document.createElement('textarea');
+    textarea.value = value;
+    textarea.setAttribute('readonly', '');
+    textarea.style.position = 'fixed';
+    textarea.style.opacity = '0';
+    document.body.appendChild(textarea);
+    textarea.select();
+    try {
+      document.execCommand('copy');
+    } catch (_) {
+      // Ignore copy failure in restricted contexts
+    }
+    document.body.removeChild(textarea);
+  };
+
+  btn.addEventListener('click', () => {
+    const url = STUDIO_CONFIG.instagramUrl;
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(url).catch(() => copyFallback(url));
+    } else {
+      copyFallback(url);
+    }
+
+    if (label) {
+      label.textContent = 'Link Copied!';
+      clearTimeout(resetTimer);
+      resetTimer = setTimeout(() => {
+        label.textContent = 'Copy Link';
+      }, 2400);
+    }
+    showToast('Instagram link copied! Opening Instagram...');
   });
 }
 
