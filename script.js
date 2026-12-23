@@ -17,7 +17,8 @@
     specialistName: 'Kristin Tackett',
     city: 'Kingsport, Tennessee',
 
-    bookingUrl: 'https://www.facebook.com/share/1FpADkuexw/',
+    bookingUrl: 'https://book.squareup.com/appointments/xodmbn3dr0j5xn/location/LEVC0820J9NPJ/services',
+    facebookUrl: 'https://www.facebook.com/share/1FpADkuexw/',
     instagramHandle: '@coffin.nails84',
     instagramUrl: 'https://www.instagram.com/coffin.nails84?fqnt=b2ozYmg0MHB4MXgw',
 
@@ -32,6 +33,7 @@
   const ALLOWED_EXTERNAL_URLS = Object.freeze(
     new Set([
       STUDIO_CONFIG.bookingUrl,
+      STUDIO_CONFIG.facebookUrl,
       STUDIO_CONFIG.instagramUrl,
       `mailto:${STUDIO_CONFIG.email}`,
       SITE_CANONICAL_URL,
