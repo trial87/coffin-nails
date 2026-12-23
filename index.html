@@ -7,7 +7,7 @@
   <meta name="description" content="Gel-only nail studio by Kristin Tackett in Kingsport, TN. Classic gel, builder gel, soft gel extensions, and custom nail art.">
   <meta name="theme-color" content="#110e0d">
   <meta name="referrer" content="no-referrer">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; frame-src https://maps.google.com https://www.google.com; connect-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
 
   <!-- Social / Link Preview Cover -->
   <meta property="og:type" content="website">
@@ -32,7 +32,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600;1,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="styles.css?v=5">
+  <link rel="stylesheet" href="styles.css?v=6">
 </head>
 <body>
   <!-- Subtle ambient grain texture -->
@@ -675,6 +675,17 @@
                   <p class="detail-muted" data-config="addressLine2">Kingsport, Tennessee &middot; Private Studio</p>
                 </div>
               </div>
+              <div class="location-map-wrap">
+                <iframe
+                  id="studio-map-frame"
+                  class="location-map-frame"
+                  title="Interactive map showing Coffin Nails at 3616 Netherland Inn Rd, Kingsport, Tennessee"
+                  src="https://maps.google.com/maps?q=3616+Netherland+Inn+Rd,+Kingsport,+TN&amp;t=&amp;z=15&amp;ie=UTF8&amp;iwloc=&amp;output=embed"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                  sandbox="allow-scripts allow-same-origin allow-popups"
+                ></iframe>
+              </div>
               <a href="https://www.google.com/maps/search/?api=1&query=3616+Netherland+Inn+Rd,+Kingsport,+TN" class="location-directions-link" id="studio-directions-link" data-config-href="mapsUrl" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer">
                 Get Directions
               </a>
@@ -729,6 +740,23 @@
             </p>
           </div>
         </div>
+
+        <!-- Custom Nail Design Studio CTA -->
+        <div class="designer-cta-card spotlight-card reveal reveal-delay-3">
+          <div class="designer-cta-content">
+            <span class="mascot-label">Interactive Studio</span>
+            <h3 class="designer-cta-title">Design Your Own <em>Custom Gel Set</em></h3>
+            <p class="designer-cta-note">
+              Play with Coffin Nails colors, shapes, cat-eye finishes, flames, 3D florals, and patterns—then save or share your custom design straight with Kristin before your visit.
+            </p>
+          </div>
+          <a href="https://trial87.github.io/coffin-nails-designer/" class="btn btn-primary" id="open-designer-btn" data-config-href="designerUrl" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer">
+            <span>Open Nail Designer</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+        </div>
       </div>
     </section>
   </main>
@@ -747,6 +775,7 @@
         <a href="#gallery">Gallery</a>
         <a href="#policies">Policies</a>
         <a href="#book">Book</a>
+        <a href="https://trial87.github.io/coffin-nails-designer/" data-config-href="designerUrl" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer">Nail Designer</a>
       </div>
 
       <p class="footer-copy">&copy; <span id="year"></span> <span data-config="studioName">Coffin Nails</span>. All rights reserved.</p>
@@ -778,6 +807,6 @@
 <!-- Subtle toast notification -->
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-  <script src="script.js?v=5"></script>
+  <script src="script.js?v=6"></script>
 </body>
 </html>

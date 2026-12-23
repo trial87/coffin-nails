@@ -22,6 +22,7 @@
     instagramHandle: '@coffin.nails84',
     instagramUrl: 'https://www.instagram.com/coffin.nails84?fqnt=b2ozYmg0MHB4MXgw',
     mapsUrl: 'https://www.google.com/maps/search/?api=1&query=3616+Netherland+Inn+Rd,+Kingsport,+TN',
+    designerUrl: 'https://trial87.github.io/coffin-nails-designer/',
 
     email: 'coffinnails84@yahoo.com',
     hoursLine1: 'Tuesday – Saturday: 10:00 AM – 6:00 PM',
@@ -31,12 +32,16 @@
     addressLine2: 'Kingsport, Tennessee · Private Studio',
   });
 
+  const ALLOWED_MAP_EMBED_SRC =
+    'https://maps.google.com/maps?q=3616+Netherland+Inn+Rd,+Kingsport,+TN&t=&z=15&ie=UTF8&iwloc=&output=embed';
+
   const ALLOWED_EXTERNAL_URLS = Object.freeze(
     new Set([
       STUDIO_CONFIG.bookingUrl,
       STUDIO_CONFIG.facebookUrl,
       STUDIO_CONFIG.instagramUrl,
       STUDIO_CONFIG.mapsUrl,
+      STUDIO_CONFIG.designerUrl,
       `mailto:${STUDIO_CONFIG.email}`,
       SITE_CANONICAL_URL,
     ])
@@ -584,6 +589,12 @@
               if (target.getAttribute('src') !== expected) {
                 target.setAttribute('src', expected);
               }
+            }
+          }
+
+          if (target.tagName === 'IFRAME' && mutation.attributeName === 'src') {
+            if (target.id === 'studio-map-frame' && target.getAttribute('src') !== ALLOWED_MAP_EMBED_SRC) {
+              target.setAttribute('src', ALLOWED_MAP_EMBED_SRC);
             }
           }
 

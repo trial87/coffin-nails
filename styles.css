@@ -1826,6 +1826,28 @@ body.has-browser-banner .hero {
   margin-bottom: 0.15rem;
 }
 
+.location-map-wrap {
+  width: 100%;
+  height: 185px;
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  border: 1px solid var(--gold-line);
+  background-color: #141210;
+}
+
+.location-map-frame {
+  width: 100%;
+  height: 100%;
+  border: 0;
+  display: block;
+  filter: saturate(0.82) contrast(1.04) brightness(0.92);
+  transition: filter var(--transition);
+}
+
+.location-map-wrap:hover .location-map-frame {
+  filter: saturate(1) contrast(1.02) brightness(1);
+}
+
 .location-directions-link {
   display: inline-flex;
   align-items: center;
@@ -1856,7 +1878,7 @@ body.has-browser-banner .hero {
   transform: translateX(3px);
 }
 
-/* Faith, Family & Quality Control Cats Section */
+/* Behind the Chair: Craft, Family & Quality Control Cats */
 .heart-section {
   background: linear-gradient(180deg, var(--bg-espresso) 0%, #121512 100%);
   border-top: 1px solid var(--gold-line);
@@ -1968,6 +1990,54 @@ body.has-browser-banner .hero {
   font-size: 0.96rem;
   line-height: 1.7;
   max-width: 58ch;
+}
+
+/* Custom Nail Designer Callout Card */
+.designer-cta-card {
+  margin-top: 1.75rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem 2.25rem;
+  padding: clamp(1.5rem, 3vw, 2.15rem);
+  background: linear-gradient(130deg, rgba(210, 178, 127, 0.12) 0%, var(--bg-surface) 46%, rgba(61, 82, 64, 0.3) 100%);
+  border: 1px solid var(--gold-line-strong);
+  border-radius: var(--radius-md);
+  box-shadow: 0 22px 52px rgba(0, 0, 0, 0.44);
+  transition: border-color var(--transition), transform var(--transition);
+}
+
+.designer-cta-card:hover {
+  border-color: var(--gold);
+  transform: translateY(-2px);
+}
+
+.designer-cta-content {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  max-width: 60ch;
+}
+
+.designer-cta-title {
+  font-family: var(--font-display);
+  font-size: clamp(1.6rem, 2.6vw, 2.15rem);
+  font-weight: 700;
+  color: var(--ink);
+  line-height: 1.12;
+}
+
+.designer-cta-title em {
+  font-style: italic;
+  font-weight: 600;
+  color: var(--gold-soft);
+}
+
+.designer-cta-note {
+  color: var(--ink-muted);
+  font-size: 0.95rem;
+  line-height: 1.65;
 }
 
 /* Footer */
