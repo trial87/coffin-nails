@@ -29,7 +29,7 @@
     hoursLine2: 'Sunday & Monday: Closed',
     hoursLine3: 'By appointment',
     addressLine1: '3616 Netherland Inn Rd',
-    addressLine2: 'Kingsport, Tennessee · Private Studio',
+    addressLine2: 'Kingsport, Tennessee',
   });
 
   const ALLOWED_MAP_EMBED_SRC =
