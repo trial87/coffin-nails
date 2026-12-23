@@ -41,7 +41,7 @@ document.addEventListener('DOMContentLoaded', () => {
 function applyStudioConfig() {
   const configMap = { ...STUDIO_CONFIG };
 
-  document.title = `${STUDIO_CONFIG.studioName} — Gel-Only Nail Specialist | ${STUDIO_CONFIG.city}`;
+  document.title = `${STUDIO_CONFIG.studioName} — Gel-Only Nail Studio | ${STUDIO_CONFIG.city}`;
 
   document.querySelectorAll('[data-config]').forEach((el) => {
     const key = el.getAttribute('data-config');

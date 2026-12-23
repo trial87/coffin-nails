@@ -21,3 +21,4 @@ Current photos wired into **Coffin Nails** (by Kristin Tackett):
 | `family-03.jpg` | Faith & Family 03 | Filled | Smiling portrait of Kristin's daughter |
 | `family-04.jpg` | Faith & Family 04 | Filled | Family time relaxing at home with Sphynx cat |
 | `cats-qc.jpg` | Bottom Cat Joke 2 | Filled | Two Sphynx cats peeking out of a blanket (Blanket Board of Directors) |
+| `link-cover.jpg` | Social / Link Share Cover | Filled | Wedding photo used as `og:image` / `twitter:image` link preview cover |
