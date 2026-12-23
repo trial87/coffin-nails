@@ -27,6 +27,7 @@ document.addEventListener('DOMContentLoaded', () => {
   initHeaderAndMobileNav();
   initScrollSpy();
   initServiceFilters();
+  initSpotlightCards();
   initPoliciesAccordion();
   initPhotoSlotsAndLightbox();
   initScrollReveals();
@@ -140,11 +141,45 @@ function initScrollSpy() {
 }
 
 /* --------------------------------------------------------------------------
-   3. Service Menu Category Filter
+   3. Service Menu Category Filter (Sliding Pill + Stagger Animation)
    -------------------------------------------------------------------------- */
 function initServiceFilters() {
-  const filterBtns = document.querySelectorAll('[data-service-filter]');
-  const items = document.querySelectorAll('#service-menu .menu-item');
+  const bar = document.getElementById('service-filter-bar');
+  const slider = document.getElementById('service-filter-slider');
+  const layout = document.getElementById('service-menu');
+  const filterBtns = Array.from(document.querySelectorAll('[data-service-filter]'));
+  const panels = Array.from(document.querySelectorAll('#service-menu > [data-category]'));
+
+  if (!filterBtns.length || !panels.length) return;
+
+  const moveSlider = (btn) => {
+    if (!bar || !slider || !btn) return;
+    const barRect = bar.getBoundingClientRect();
+    const btnRect = btn.getBoundingClientRect();
+    slider.style.width = `${btnRect.width}px`;
+    slider.style.height = `${btnRect.height}px`;
+    slider.style.transform = `translate(${btnRect.left - barRect.left}px, ${btnRect.top - barRect.top}px)`;
+    slider.classList.add('is-ready');
+  };
+
+  const animateVisible = () => {
+    const targets = [];
+    panels.forEach((panel) => {
+      if (panel.classList.contains('is-hidden')) return;
+      if (panel.classList.contains('art-tiers-panel')) {
+        targets.push(...panel.querySelectorAll('.art-tier-card'));
+      } else {
+        targets.push(panel);
+      }
+    });
+
+    targets.forEach((el, idx) => {
+      el.classList.remove('is-animating');
+      void el.offsetWidth; // trigger reflow for smooth re-entry
+      el.style.animationDelay = `${idx * 55}ms`;
+      el.classList.add('is-animating');
+    });
+  };
 
   filterBtns.forEach((btn) => {
     btn.addEventListener('click', () => {
@@ -156,11 +191,43 @@ function initServiceFilters() {
         b.setAttribute('aria-selected', String(active));
       });
 
-      items.forEach((item) => {
-        const category = item.getAttribute('data-category');
+      moveSlider(btn);
+
+      panels.forEach((panel) => {
+        const category = panel.getAttribute('data-category');
         const show = target === 'all' || category === target;
-        item.classList.toggle('is-hidden', !show);
+        panel.classList.toggle('is-hidden', !show);
       });
+
+      if (layout) {
+        layout.classList.toggle('is-single', target === 'manicures' || target === 'extensions');
+      }
+
+      animateVisible();
+    });
+  });
+
+  const activeBtn = filterBtns.find((b) => b.classList.contains('is-active')) || filterBtns[0];
+  requestAnimationFrame(() => moveSlider(activeBtn));
+  window.addEventListener('resize', () => {
+    const current = filterBtns.find((b) => b.classList.contains('is-active')) || filterBtns[0];
+    moveSlider(current);
+  });
+}
+
+/* --------------------------------------------------------------------------
+   3b. Subtle Cursor Spotlight Sheen on Pricing & Perk Cards
+   -------------------------------------------------------------------------- */
+function initSpotlightCards() {
+  if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    return;
+  }
+  const cards = document.querySelectorAll('.spotlight-card');
+  cards.forEach((card) => {
+    card.addEventListener('pointermove', (event) => {
+      const rect = card.getBoundingClientRect();
+      card.style.setProperty('--mx', `${event.clientX - rect.left}px`);
+      card.style.setProperty('--my', `${event.clientY - rect.top}px`);
     });
   });
 }

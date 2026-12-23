@@ -257,106 +257,178 @@
       </div>
     </section>
 
-    <!-- Services Menu Section -->
+    <!-- Services & Pricing Section -->
     <section class="section services" id="services">
       <div class="container">
         <div class="section-header">
           <div>
-            <p class="eyebrow reveal">Service Menu</p>
-            <h2 class="section-title reveal reveal-delay-1">Curated <em>Gel</em> Services</h2>
+            <p class="eyebrow reveal">Service Menu &amp; Pricing</p>
+            <h2 class="section-title reveal reveal-delay-1">Gel Services &amp; <em>Art Tiers</em></h2>
           </div>
           <p class="section-intro reveal reveal-delay-2">
-            Shaping, cuticle care, and cuticle oil included with every visit. Message for quotes.
+            Shaping, gentle cuticle care, and up to two solid colors are included with every gel service.
           </p>
         </div>
 
-        <!-- Category Filters -->
-        <div class="filter-bar reveal" role="tablist" aria-label="Filter services by category">
-          <button class="filter-btn is-active" type="button" role="tab" aria-selected="true" data-service-filter="all" id="filter-srv-all">All Services</button>
+        <!-- Animated Sliding Category Filter Bar -->
+        <div class="filter-bar filter-bar-sliding reveal" role="tablist" aria-label="Filter services by category" id="service-filter-bar">
+          <span class="filter-slider" id="service-filter-slider" aria-hidden="true"></span>
+          <button class="filter-btn is-active" type="button" role="tab" aria-selected="true" data-service-filter="all" id="filter-srv-all">All</button>
           <button class="filter-btn" type="button" role="tab" aria-selected="false" data-service-filter="manicures" id="filter-srv-manicures">Manicures</button>
-          <button class="filter-btn" type="button" role="tab" aria-selected="false" data-service-filter="structure" id="filter-srv-structure">Builder &amp; Extensions</button>
-          <button class="filter-btn" type="button" role="tab" aria-selected="false" data-service-filter="art" id="filter-srv-art">Nail Art</button>
-          <button class="filter-btn" type="button" role="tab" aria-selected="false" data-service-filter="care" id="filter-srv-care">Removal</button>
+          <button class="filter-btn" type="button" role="tab" aria-selected="false" data-service-filter="extensions" id="filter-srv-extensions">Extensions</button>
+          <button class="filter-btn" type="button" role="tab" aria-selected="false" data-service-filter="art" id="filter-srv-art">Art Tiers</button>
         </div>
 
-        <!-- Menu List -->
-        <div class="menu-grid" id="service-menu">
-          <article class="menu-item" data-category="manicures">
-            <div class="menu-item-main">
-              <div class="menu-item-head">
-                <h3 class="menu-item-title">Natural Manicure</h3>
+        <!-- Organized Pricing Grid -->
+        <div class="pricing-layout" id="service-menu">
+          <!-- Panel 1: Manicures -->
+          <article class="pricing-card spotlight-card" data-category="manicures">
+            <div class="pricing-card-head">
+              <div>
+                <span class="pricing-kicker">Natural &amp; Structured</span>
+                <h3 class="pricing-card-title">Manicures</h3>
               </div>
-              <p class="menu-item-desc">Shaping, cuticle care, buffing or clear coat, and hand massage.</p>
-            </div>
-            <div class="menu-item-meta">
               <a href="#book" class="menu-book-link" data-config-href="bookingUrl" target="_blank" rel="noopener noreferrer">Book</a>
             </div>
+            <ul class="price-list">
+              <li class="price-row">
+                <span class="price-name">Classic Manicure</span>
+                <span class="price-dots" aria-hidden="true"></span>
+                <span class="price-amount">$25</span>
+              </li>
+              <li class="price-row">
+                <span class="price-name">Gel Manicure</span>
+                <span class="price-dots" aria-hidden="true"></span>
+                <span class="price-amount">$35</span>
+              </li>
+              <li class="price-row">
+                <span class="price-name">Structured Gel Manicure</span>
+                <span class="price-dots" aria-hidden="true"></span>
+                <span class="price-amount">$45</span>
+              </li>
+              <li class="price-row">
+                <span class="price-name">Builder Gel Overlay</span>
+                <span class="price-dots" aria-hidden="true"></span>
+                <span class="price-amount">$50</span>
+              </li>
+              <li class="price-row">
+                <span class="price-name">Builder Gel Rebalance</span>
+                <span class="price-dots" aria-hidden="true"></span>
+                <span class="price-amount">$45</span>
+              </li>
+            </ul>
           </article>
 
-          <article class="menu-item" data-category="manicures">
-            <div class="menu-item-main">
-              <div class="menu-item-head">
-                <h3 class="menu-item-title">Gel Manicure</h3>
+          <!-- Panel 2: Soft Gel Extensions & Removal -->
+          <article class="pricing-card spotlight-card" data-category="extensions">
+            <div class="pricing-card-head">
+              <div>
+                <span class="pricing-kicker">Full-Coverage Length</span>
+                <h3 class="pricing-card-title">Soft Gel Extensions</h3>
               </div>
-              <p class="menu-item-desc">Classic manicure finished with glossy, chip-resistant gel polish.</p>
-            </div>
-            <div class="menu-item-meta">
               <a href="#book" class="menu-book-link" data-config-href="bookingUrl" target="_blank" rel="noopener noreferrer">Book</a>
             </div>
+            <div class="length-grid">
+              <div class="length-pill">
+                <span class="length-label">Short</span>
+                <span class="length-price">$50</span>
+              </div>
+              <div class="length-pill">
+                <span class="length-label">Medium</span>
+                <span class="length-price">$55</span>
+              </div>
+              <div class="length-pill">
+                <span class="length-label">Long</span>
+                <span class="length-price">$60</span>
+              </div>
+              <div class="length-pill">
+                <span class="length-label">XL</span>
+                <span class="length-price">$65</span>
+              </div>
+            </div>
+            <ul class="price-list price-list-compact">
+              <li class="price-row">
+                <span class="price-name">Removal + New Set</span>
+                <span class="price-dots" aria-hidden="true"></span>
+                <span class="price-amount">+$10</span>
+              </li>
+              <li class="price-row">
+                <span class="price-name">Removal Only</span>
+                <span class="price-dots" aria-hidden="true"></span>
+                <span class="price-amount">$20</span>
+              </li>
+            </ul>
           </article>
 
-          <article class="menu-item" data-category="structure">
-            <div class="menu-item-main">
-              <div class="menu-item-head">
-                <h3 class="menu-item-title">Builder Gel Overlay &amp; Fill</h3>
+          <!-- Panel 3: The Art Tiers -->
+          <div class="art-tiers-panel" data-category="art">
+            <div class="art-tiers-header">
+              <div>
+                <span class="pricing-kicker">Add-On Nail Art</span>
+                <h3 class="pricing-card-title">The Art Tiers</h3>
               </div>
-              <p class="menu-item-desc">Strengthening builder gel over natural nails for smooth, lasting growth.</p>
+              <span class="art-tiers-note">Added to any base service · Final quote confirmed before we start</span>
             </div>
-            <div class="menu-item-meta">
-              <a href="#book" class="menu-book-link" data-config-href="bookingUrl" target="_blank" rel="noopener noreferrer">Book</a>
-            </div>
-          </article>
 
-          <article class="menu-item" data-category="structure">
-            <div class="menu-item-main">
-              <div class="menu-item-head">
-                <h3 class="menu-item-title">Soft Gel Extensions</h3>
-              </div>
-              <p class="menu-item-desc">Lightweight full-coverage soft gel tips custom-fitted for instant length.</p>
-            </div>
-            <div class="menu-item-meta">
-              <a href="#book" class="menu-book-link" data-config-href="bookingUrl" target="_blank" rel="noopener noreferrer">Book</a>
-            </div>
-          </article>
+            <div class="art-tiers-grid">
+              <article class="art-tier-card spotlight-card">
+                <div class="art-tier-top">
+                  <h4 class="art-tier-name">Dominion</h4>
+                  <span class="art-tier-price">+$10</span>
+                </div>
+                <span class="art-tier-vibe">Simple &middot; Delicate</span>
+                <p class="art-tier-desc">Chrome, cat-eye, fine linework, or minimal accent nails.</p>
+              </article>
 
-          <article class="menu-item" data-category="art">
-            <div class="menu-item-main">
-              <div class="menu-item-head">
-                <h3 class="menu-item-title">Custom Gel Nail Art</h3>
-              </div>
-              <p class="menu-item-desc">From simple accents and chrome to full hand-painted and 3D sculpted designs.</p>
-            </div>
-            <div class="menu-item-meta">
-              <a href="#book" class="menu-book-link" data-config-href="bookingUrl" target="_blank" rel="noopener noreferrer">Inquire</a>
-            </div>
-          </article>
+              <article class="art-tier-card spotlight-card">
+                <div class="art-tier-top">
+                  <h4 class="art-tier-name">Virtue</h4>
+                  <span class="art-tier-price">+$20</span>
+                </div>
+                <span class="art-tier-vibe">Elevated &middot; Detailed</span>
+                <p class="art-tier-desc">Multiple art nails, aura or ombré, hand-painted details, or simple charms.</p>
+              </article>
 
-          <article class="menu-item" data-category="care">
-            <div class="menu-item-main">
-              <div class="menu-item-head">
-                <h3 class="menu-item-title">Gentle Gel Removal</h3>
-              </div>
-              <p class="menu-item-desc">Safe soak-off removal and conditioning. Gel only — no acrylic or dip.</p>
+              <article class="art-tier-card spotlight-card">
+                <div class="art-tier-top">
+                  <h4 class="art-tier-name">Throne</h4>
+                  <span class="art-tier-price">+$30</span>
+                </div>
+                <span class="art-tier-vibe">Intricate &middot; Ornate</span>
+                <p class="art-tier-desc">Full-set detailed art, mixed techniques, crystals, charms, and 3D accents.</p>
+              </article>
+
+              <article class="art-tier-card spotlight-card">
+                <div class="art-tier-top">
+                  <h4 class="art-tier-name">Seraph</h4>
+                  <span class="art-tier-price">+$40+</span>
+                </div>
+                <span class="art-tier-vibe">Custom &middot; One of a Kind</span>
+                <p class="art-tier-desc">Extensive hand painting, statement 3D art, and fully custom creations.</p>
+              </article>
             </div>
-            <div class="menu-item-meta">
-              <a href="#book" class="menu-book-link" data-config-href="bookingUrl" target="_blank" rel="noopener noreferrer">Book</a>
-            </div>
-          </article>
+          </div>
         </div>
 
-        <p class="menu-footnote reveal">
-          Have a specific design in mind? Send an inspo photo on <a href="#book" data-config-href="bookingUrl" target="_blank" rel="noopener noreferrer">Facebook</a> or <a href="#book" data-config-href="instagramUrl" target="_blank" rel="noopener noreferrer">Instagram</a> before booking.
-        </p>
+        <!-- Quick Good-to-Know Strip -->
+        <div class="pricing-notes reveal">
+          <span>Up to 2 solid colors included <strong>(3+ colors +$5)</strong></span>
+          <span class="notes-dot" aria-hidden="true"></span>
+          <span>Repairs start at <strong>$5 / nail</strong></span>
+          <span class="notes-dot" aria-hidden="true"></span>
+          <span>Starting prices &middot; Send inspo on <a href="#book" data-config-href="bookingUrl" target="_blank" rel="noopener noreferrer">Facebook</a> or <a href="#book" data-config-href="instagramUrl" target="_blank" rel="noopener noreferrer">Instagram</a></span>
+        </div>
+
+        <!-- Compact Refer a Friend Perk -->
+        <div class="referral-banner spotlight-card reveal">
+          <div class="referral-badge" aria-hidden="true">$10 / $10</div>
+          <div class="referral-copy">
+            <span class="pricing-kicker">Refer a Friend</span>
+            <h3 class="referral-title">Give $10, <em>Get $10.</em></h3>
+            <p class="referral-desc">When your friend completes their first visit, you both get $10 off a base service. <span class="referral-fine">(Art &amp; add-ons priced separately.)</span></p>
+          </div>
+          <a href="#book" class="btn btn-sage btn-sm" data-config-href="bookingUrl" target="_blank" rel="noopener noreferrer">Share &amp; Book</a>
+        </div>
       </div>
     </section>
 
@@ -528,6 +600,16 @@
             </button>
             <div class="accordion-panel">
               <p>This studio works exclusively with gel products — including soft gel polish, structured builder gel, and soft gel extensions. For safety and nail health, please arrive with bare nails if you are coming from acrylics, dip powder, or hard gel applied elsewhere, or message me beforehand so we can confirm compatibility.</p>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <button class="accordion-trigger" type="button" aria-expanded="false" id="policy-btn-refund">
+              <span>Speak Up, Timing &amp; Refund Policy</span>
+              <span class="accordion-icon" aria-hidden="true"></span>
+            </button>
+            <div class="accordion-panel">
+              <p>Love a tweak to the shape, length, or color? Speak up while you’re in the chair—I’m a nail artist, not a mind reader, and I’m always happy to adjust on the spot. Please allow plenty of time and book nail art ahead. Because of the time and products invested, completed services aren’t refundable (except where required by law), though I’m always glad to fix any service-related issues.</p>
             </div>
           </div>
 
