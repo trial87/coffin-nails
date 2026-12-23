@@ -21,13 +21,14 @@
     facebookUrl: 'https://www.facebook.com/share/1FpADkuexw/',
     instagramHandle: '@coffin.nails84',
     instagramUrl: 'https://www.instagram.com/coffin.nails84?fqnt=b2ozYmg0MHB4MXgw',
+    mapsUrl: 'https://www.google.com/maps/search/?api=1&query=3616+Netherland+Inn+Rd,+Kingsport,+TN',
 
     email: 'coffinnails84@yahoo.com',
     hoursLine1: 'Tuesday – Saturday: 10:00 AM – 6:00 PM',
     hoursLine2: 'Sunday & Monday: Closed',
     hoursLine3: 'By appointment',
-    addressLine1: 'Kingsport, Tennessee',
-    addressLine2: '3616 Netherland Inn Rd',
+    addressLine1: '3616 Netherland Inn Rd',
+    addressLine2: 'Kingsport, Tennessee · Private Studio',
   });
 
   const ALLOWED_EXTERNAL_URLS = Object.freeze(
@@ -35,6 +36,7 @@
       STUDIO_CONFIG.bookingUrl,
       STUDIO_CONFIG.facebookUrl,
       STUDIO_CONFIG.instagramUrl,
+      STUDIO_CONFIG.mapsUrl,
       `mailto:${STUDIO_CONFIG.email}`,
       SITE_CANONICAL_URL,
     ])

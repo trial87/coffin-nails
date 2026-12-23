@@ -32,7 +32,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600;1,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="styles.css?v=4">
+  <link rel="stylesheet" href="styles.css?v=5">
 </head>
 <body>
   <!-- Subtle ambient grain texture -->
@@ -122,9 +122,6 @@
           </div>
 
           <div class="hero-quick-links reveal reveal-delay-4">
-            <a href="https://book.squareup.com/appointments/xodmbn3dr0j5xn/location/LEVC0820J9NPJ/services" class="btn btn-sage btn-sm" id="hero-booking-tab" data-config-href="bookingUrl" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer">
-              Booking
-            </a>
             <a href="https://www.instagram.com/coffin.nails84?fqnt=b2ozYmg0MHB4MXgw" class="inline-contact-link" id="hero-instagram-link" data-config-href="instagramUrl" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer">
               Instagram
             </a>
@@ -664,10 +661,23 @@
               <p class="detail-value" data-config="hoursLine2">Sunday &amp; Monday: Closed</p>
               <p class="detail-muted" data-config="hoursLine3">By appointment</p>
             </div>
-            <div class="detail-block">
-              <span class="detail-label">Location</span>
-              <p class="detail-value" data-config="addressLine1">Kingsport, Tennessee</p>
-              <p class="detail-muted" data-config="addressLine2">3616 Netherland Inn Rd</p>
+            <div class="detail-block location-card">
+              <div class="location-card-head">
+                <span class="location-pin" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                    <path d="M12 21s7-6.2 7-11.5A7 7 0 105 9.5C5 14.8 12 21 12 21z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+                    <circle cx="12" cy="9.5" r="2.5" stroke="currentColor" stroke-width="1.6"/>
+                  </svg>
+                </span>
+                <div>
+                  <span class="detail-label">Studio Location</span>
+                  <p class="location-street" data-config="addressLine1">3616 Netherland Inn Rd</p>
+                  <p class="detail-muted" data-config="addressLine2">Kingsport, Tennessee &middot; Private Studio</p>
+                </div>
+              </div>
+              <a href="https://www.google.com/maps/search/?api=1&query=3616+Netherland+Inn+Rd,+Kingsport,+TN" class="location-directions-link" id="studio-directions-link" data-config-href="mapsUrl" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer">
+                Get Directions
+              </a>
             </div>
             <div class="detail-block">
               <span class="detail-label">Direct Contact</span>
@@ -679,16 +689,16 @@
       </div>
     </section>
 
-    <!-- Faith, Family & Quality Control Cats Section -->
+    <!-- Behind the Chair: Craft, Family & Quality Control Cats -->
     <section class="section heart-section" id="heart">
       <div class="container">
         <div class="heart-header">
           <div>
             <p class="eyebrow reveal">Behind the Chair</p>
-            <h2 class="section-title reveal reveal-delay-1">Rooted in <em>Faith &amp; Family.</em></h2>
+            <h2 class="section-title reveal reveal-delay-1">Heart, Family &amp; <em>The Craft.</em></h2>
           </div>
           <p class="heart-copy reveal reveal-delay-2">
-            Outside the studio, Kristin is a proud mother who treasures time with her family and puts her faith in God at the center of everything she does. That same gratitude, patience, and genuine care carries into every appointment at Coffin Nails.
+            Kristin approaches every set with patience, precision, and genuine pride in her craft—treating every nail like a small work of art. Outside the studio, she’s a devoted mother grounded by family and quiet faith, bringing that same warmth and attention to detail to every client in her chair.
           </p>
         </div>
 
@@ -768,6 +778,6 @@
 <!-- Subtle toast notification -->
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-  <script src="script.js?v=4"></script>
+  <script src="script.js?v=5"></script>
 </body>
 </html>

@@ -1784,6 +1784,78 @@ body.has-browser-banner .hero {
   color: var(--ink-muted);
 }
 
+.location-card {
+  gap: 0.9rem;
+  padding: 1.05rem 1.15rem;
+  background: linear-gradient(135deg, rgba(61, 82, 64, 0.24) 0%, rgba(255, 255, 255, 0.02) 100%);
+  border: 1px solid var(--sage-line);
+  border-radius: var(--radius-sm);
+  transition: border-color var(--transition), transform var(--transition);
+}
+
+.location-card:hover {
+  border-color: var(--sage-line-strong);
+  transform: translateY(-2px);
+}
+
+.location-card-head {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.85rem;
+}
+
+.location-pin {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  margin-top: 0.1rem;
+  background-color: var(--sage-tint);
+  border: 1px solid var(--sage-line-strong);
+  color: var(--sage-bright);
+}
+
+.location-street {
+  font-family: var(--font-display);
+  font-size: 1.16rem;
+  font-weight: 700;
+  color: var(--ink);
+  line-height: 1.2;
+  margin-bottom: 0.15rem;
+}
+
+.location-directions-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  align-self: flex-start;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--gold-soft);
+  border-bottom: 1px solid var(--gold-line-strong);
+  padding-bottom: 2px;
+  transition: color var(--transition), border-color var(--transition);
+}
+
+.location-directions-link::after {
+  content: '→';
+  display: inline-block;
+  transition: transform var(--transition);
+}
+
+.location-directions-link:hover {
+  color: var(--sage-bright);
+  border-bottom-color: var(--sage-bright);
+}
+
+.location-directions-link:hover::after {
+  transform: translateX(3px);
+}
+
 /* Faith, Family & Quality Control Cats Section */
 .heart-section {
   background: linear-gradient(180deg, var(--bg-espresso) 0%, #121512 100%);
